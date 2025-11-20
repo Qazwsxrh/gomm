@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>👑 محاكي الخليفة العادل</title>
+  <script src="https://cdn.telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    body { margin:0; background:#0d1b2a; color:#f4f1de; font-family: 'Cairo', Arial; text-align:center; padding:10px; }
+    h1 { color:#e09f3e; text-shadow: 0 0 10px #ffd700; }
+    .card { background:#1b263b; margin:15px auto; padding:20px; border-radius:15px; max-width:500px; box-shadow:0 0 20px #415a77; }
+    button { background:#e09f3e; color:black; padding:15px; margin:10px; width:90%; border:none; border-radius:10px; font-size:18px; font-weight:bold; }
+    .stats { display:flex; justify-content:space-around; flex-wrap:wrap; }
+    .stat { background:#415a77; padding:10px; margin:5px; border-radius:10px; min-width:100px; }
+  </style>
+</head>
+<body>
+  <h1>👑 محاكي الخليفة العادل</h1>
+  <p>أنت الآن الخليفة هارون الرشيد الجديد.. حكم بالعدل وازدهر الخلافة!</p>
+
+  <div class="stats">
+    <div class="stat">💰 الخزانة: <span id="gold">10000</span></div>
+    <div class="stat">🕌 رضا الشعب: <span id="happiness">70</span>%</div>
+    <div class="stat">⚔️ قوة الجيش: <span id="army">80</span>%</div>
+    <div class="stat">📜 العدل: <span id="justice">75</span>%</div>
+    <div class="stat">🕋 الدين: <span id="faith">90</span>%</div>
+    <div class="stat">السنة: <span id="year">1447</span> هـ</div>
+  </div>
+
+  <div class="card">
+    <h3>القرار اليومي:</h3>
+    <p id="event">جاري التحميل...</p>
+    <button onclick="decision(0)">الخيار الأول (عدل)</button>
+    <button onclick="decision(1)">الخيار الثاني (رحمة)</button>
+    <button onclick="decision(2)">الخيار الثالث (قوة)</button>
+  </div>
+
+  <div class="card" id="result" style="display:none;"></div>
+
+  <script src="khalifah_simulator.js"></script>
+</body>
+</html>

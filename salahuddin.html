@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🏰 صلاح الدين الأيوبي - فاتح القدس</title>
+  <script src="https://cdn.telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    body { margin:0; background:#2b2118; color:#f4f1de; text-align:center; font-family:Arial; }
+    canvas { border:5px solid #d4af37; border-radius:20px; margin:20px auto; display:block; }
+    button { background:#d4af37; color:black; padding:15px 25px; margin:10px; border:none; border-radius:10px; font-weight:bold; }
+    #info { background:#1b263b; padding:15px; border-radius:15px; margin:10px; }
+  </style>
+</head>
+<body>
+  <h1>🏰 صلاح الدين الأيوبي</h1>
+  <p>قد القدس.. وحرر بيت المقدس من الصليبيين!</p>
+  <div id="info">الجيش: 50000 ⚔️ | القلاع: 3 🏯 | السنة: 583 هـ</div>
+  <canvas id="map" width="800" height="500"></canvas>
+  <button onclick="attack()">⚔️ هاجم القلعة</button>
+  <button onclick="train()">🛡️ درّب الجيش</button>
+  <button onclick="pray()">🤲 ادعُ الله بالنصر</button>
+
+  <script src="salahuddin.js"></script>
+</body>
+</html>

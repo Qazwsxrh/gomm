@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>بين المؤمنين 🔍</title>
+  <script src="https://cdn.telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    body { margin:0; background:#1a1a2e; color:#eee; font-family:Arial; text-align:center; }
+    canvas { border:5px solid #9b59b6; border-radius:20px; margin:20px auto; display:block; }
+    #tasks { margin:20px; padding:15px; background:#16213e; border-radius:15px; }
+    button { padding:15px 30px; margin:10px; background:#e74c3c; border:none; border-radius:10px; color:white; font-size:18px; }
+  </style>
+</head>
+<body>
+  <h1>🔍 بين المؤمنين</h1>
+  <p>اكتشف المنافق بين المؤمنين قبل أن يفسد في الأرض!</p>
+  <div id="tasks">المهمات المتبقية: 5</div>
+  <canvas id="game" width="800" height="600"></canvas>
+  <button onclick="report()">⚠️ أبلغ عن منافق</button>
+  <button onclick="doTask()">✅ أدِّ مهمة (صلاة، قرآن، صدقة...)</button>
+
+  <script src="among-halal.js"></script>
+</body>
+</html>

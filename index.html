@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>جري في الصراط المستقيم</title>
+  <script src="https://cdn.telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <h1>🏃‍♂️ جري في الصراط المستقيم</h1>
+    <div id="score">النقاط: 0</div>
+    <canvas id="gameCanvas" width="400" height="600"></canvas>
+    
+    <div id="controls">
+      <button onclick="moveLeft()">⬅️</button>
+      <button onclick="jump()">⬆️ قفز</button>
+      <button onclick="moveRight()">➡️</button>
+    </div>
+
+    <div id="premium-ad" style="display:none; margin:20px; padding:20px; background:#fff8d6; border-radius:15px;">
+      <p>💎 انتهت فترة التجربة المجانية!</p>
+      <p>اشترك في البريميوم لتلعب بدون حدود</p>
+      <button onclick="Telegram.WebApp.openTelegramLink('https://t.me/IslamicGamesPay')">اشترك الآن</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+  <script>
+    // التحقق من البريميوم عبر initData
+    const user = Telegram.WebApp.initDataUnsafe.user;
+    const isPremium = user?.premium || false; // أو تحقق من السيرفر لاحقاً
+
+    if (!isPremium) {
+      setTimeout(() => {
+        document.getElementById('premium-ad').style.display = 'block';
+        // عرض إعلان حلال كل 3 دقائق
+        setInterval(() => {
+          alert("📖 حمل تطبيق القرآن الكريم المجاني: t.me/QuranPro");
+        }, 180000);
+      }, 15 * 24 * 60 * 60 * 1000); // بعد 15 يوم
+    }
+  </script>
+</body>
+</html>
